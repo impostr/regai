@@ -1,0 +1,35 @@
+CDSCO GMP INSPECTION REPORT TEMPLATE
+=====================================
+
+INSPECTION REPORT NO: [REPORT_NUMBER]
+DATE OF INSPECTION: [DATE]
+NAME OF FIRM: [FIRM_NAME]
+ADDRESS: [ADDRESS]
+LICENSE NUMBER: [LICENSE_NO]
+INSPECTING OFFICER(S): [INSPECTOR_NAMES]
+
+1. EXECUTIVE SUMMARY
+---------------------
+[Brief summary of inspection outcomes]
+
+2. OBSERVATIONS
+---------------
+Observation No. 1:
+Category: [Critical / Major / Minor]
+Observation: [Detailed observation]
+Regulatory Reference: [Schedule M / GMP Clause]
+
+3. CRITICAL FINDINGS
+--------------------
+[List of critical deficiencies requiring immediate action]
+
+4. RECOMMENDATIONS
+------------------
+[Action items for the inspected facility]
+
+5. CONCLUSION
+-------------
+[Overall assessment and next steps]
+
+Inspector Signature: ___________________
+Date: ___________________

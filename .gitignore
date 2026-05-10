@@ -1,0 +1,14 @@
+.env
+logs/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+node_modules/
+dist/
+.DS_Store
+*.egg-info/
+.venv/
+venv/
+data/sample_inputs/*.txt
+.claude/
